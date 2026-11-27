@@ -1,0 +1,36 @@
+text,label
+What is binary search,DSA
+Explain stack and queue,DSA
+What is a linked list,DSA
+How does recursion work,DSA
+Explain time complexity,DSA
+What is a binary tree,DSA
+How does BFS work,DSA
+What is normalization in database,SQL
+Explain SQL joins,SQL
+What is an index in database,SQL
+Explain primary key,SQL
+What is a foreign key,SQL
+How does GROUP BY work,SQL
+What is database transaction,SQL
+What is load balancing,System Design
+Explain horizontal scaling,System Design
+What is database sharding,System Design
+Explain caching,System Design
+What is a message queue,System Design
+How does microservice architecture work,System Design
+What is API gateway,System Design
+How does React state work,Web Development
+What is middleware in Express,Web Development
+How does HTTP work,Web Development
+What is REST API,Web Development
+Explain JWT authentication,Web Development
+What is CORS,Web Development
+How does Node.js work,Web Development
+What is supervised learning,AI/ML
+What is regression,AI/ML
+Explain classification,AI/ML
+What is overfitting,AI/ML
+What is an ML feature,AI/ML
+Explain train test split,AI/ML
+What is a neural network,AI/ML
